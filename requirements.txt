@@ -1,0 +1,15 @@
+Flask>=3.1,<4
+Flask-SQLAlchemy>=3.1,<4
+Flask-Migrate>=4,<5
+Flask-WTF>=1.2,<2
+python-dotenv
+requests
+pandas>=2.2
+openpyxl>=3.1
+phonenumbers
+pytest
+waitress
+defusedxml
+
+twilio>=9.14,<10
+pyodbc==5.5.0
